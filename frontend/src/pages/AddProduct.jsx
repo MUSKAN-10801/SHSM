@@ -73,7 +73,7 @@ function AddProduct() {
 
             <main className="products-section">
                 <div className="section-heading">
-                    <span className="section-tag">SELL ON CAMPUSCART</span>
+                    <span className="section-tag">SELL ON SHSM</span>
                     <h2>List Your Product 🛍️</h2>
                     <p>Give your unused items a new home.</p>
                 </div>

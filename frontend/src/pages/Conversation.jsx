@@ -113,7 +113,7 @@ function Conversation() {
             <main className="products-section">
 
                 <div className="section-heading">
-                    <span className="section-tag">CAMPUSCART CHAT</span>
+                    <span className="section-tag">SHSM CHAT</span>
                     <h2>Conversation 💬</h2>
                 </div>
 

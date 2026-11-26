@@ -336,14 +336,14 @@ function Home() {
             {/* FOOTER */}
             <footer className="footer">
 
-                <h3>CampusCart 💜</h3>
+                <h3>SHSM 💜</h3>
 
                 <p>
                     Making student life easier, one exchange at a time.
                 </p>
 
                 <span>
-                    © 2026 CampusCart. Made for students.
+                    © 2026 SHSM. Made for students.
                 </span>
 
             </footer>
