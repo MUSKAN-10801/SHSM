@@ -108,7 +108,7 @@ function Meetups() {
                 <Link to="/" className="brand">
                     <span className="brand-icon">S</span>
                     <span>
-                        Campus<span className="brand-highlight">Cart</span>
+                        SH<span className="brand-highlight">SM</span>
                     </span>
                 </Link>
 

@@ -62,9 +62,7 @@ function Home() {
 
                 <Link to="/" className="brand">
                     <span className="brand-icon">S</span>
-                    <span>
-                        Campus<span className="brand-highlight">Cart</span>
-                    </span>
+                    <span className="brand-highlight">SHSM</span>
                 </Link>
 
                 <nav className="nav-links">
@@ -212,7 +210,6 @@ function Home() {
                         </div>
                     </div>
 
-                    {/* SEARCH */}
                     <div className="search-box">
                         <span>🔍</span>
 
@@ -224,7 +221,6 @@ function Home() {
                         />
                     </div>
 
-                    {/* CATEGORY FILTER */}
                     <div className="category-list">
 
                         {categories.map((item) => (
@@ -241,7 +237,6 @@ function Home() {
 
                     </div>
 
-                    {/* PRODUCT LIST */}
                     {loading ? (
                         <p className="empty-message">
                             Loading products...
@@ -333,7 +328,6 @@ function Home() {
 
             </main>
 
-            {/* FOOTER */}
             <footer className="footer">
 
                 <h3>SHSM 💜</h3>

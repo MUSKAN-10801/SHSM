@@ -64,7 +64,7 @@ function Wishlist() {
             <header className="navbar">
                 <Link to="/" className="brand">
                     <span className="brand-icon">S</span>
-                    <span>Campus<span className="brand-highlight">Cart</span></span>
+                    <span>SH<span className="brand-highlight">SM</span></span>
                 </Link>
 
                 <Link to="/">← Back to Marketplace</Link>
